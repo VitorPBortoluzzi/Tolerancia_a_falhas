@@ -1,6 +1,6 @@
 import random
 
-
+#Atrasado
 def consenso_bizantino(processos, falhos):
     print(f"\n--- Teste com {processos} processos e {falhos} falhos ---")
     # Verificação da condição de Lamport

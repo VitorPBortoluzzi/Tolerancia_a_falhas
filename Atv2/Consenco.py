@@ -1,5 +1,5 @@
 import random
-
+#Atrasado
 # Função que simula um consenso entre um número dado de processos
 def consenso(processos):
     # Cada processo "vota" randomicamente 0 ou 1
